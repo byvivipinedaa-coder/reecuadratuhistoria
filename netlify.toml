@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/MA_02_reencuadra_tu_historia.html"
+  to = "/"
+  status = 301
